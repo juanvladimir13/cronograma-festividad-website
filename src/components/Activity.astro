@@ -1,0 +1,32 @@
+---
+const { name, details=[] } = Astro.props;
+---
+
+<p>{name}</p>
+{
+  details.length > 0 && (
+    <ul>
+      {details.map(item => (
+        <li>{item}</li>
+      ))}
+    </ul>
+  )
+}
+
+<style>
+  p {
+    font-size: 1.9rem;
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  ul {
+    list-style: outside;
+    padding: 0px 35px;
+  }
+
+  li {
+    font-size: 1.8rem;
+    line-height: 1.1;
+  }
+</style>

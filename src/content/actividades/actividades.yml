@@ -1,0 +1,41 @@
+title: "Nuevo Horizonte"
+aniversario: "51 anos de fundación"
+activities:
+  - day: "Sábado 9 de octubre"
+    hours:
+      - hour: "8:00 am 🌝"
+        image: 'uno.jpg'
+        activities:
+          - name: "Deportes Sub 8,10,11 y 13"
+          - name: "Juegos Populares"
+            details:
+              - Carrera embolsau
+              - Sortija
+              - Pejichi
+              - Fuerza en la soga
+              - Palo encebau
+              - Carrera del aro y bicicleta
+      - hour: "8:00 pm 🌚"
+        image: 'uno.jpg'
+        activities:
+          - name: "Tradicional desfile de faroles"
+          - name: Concurso de faroles
+          - name: Festival de poesía y canto
+          - name: Danzas típicas
+          - name: Presentación de ballet
+          - name: Elección de Miss y Señorita Nuevo Horizonte
+          - name: Serenata
+          - name: Fuegos artificiales
+          - name: Verbena popular
+  - day: "Domingo 10 de octubre"
+    hours:
+      - hour: "9:00 am 🌝"
+        activities:
+          - name: "Acto cívico con la presencia de autoridades, instituciones y comunidad en general"
+      - hour: "10:00 am 🌝"
+        activities:
+          - name: "Desfile cívico"
+      - hour: "2:00 pm 🌚"
+        image: 'uno.jpg'
+        activities:
+          - name: "Campeonato relámpago de futbol fuerza libre"

@@ -1,0 +1,75 @@
+---
+import Activity from "./Activity.astro";
+const { hour, activities, image, reverse = false } = Astro.props;
+---
+
+<div class:list={["activities", { direction: reverse }]}>
+  <div class="hour">
+    <p>{hour}</p>
+    {
+      (
+        <ul>
+          {activities.map(({ name, details = [] }) => (
+            <li>
+              <Activity name={name} details={details} />
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+
+  <picture>
+    {image && <img src={image} alt="..." srcset="" />}
+  </picture>
+</div>
+
+<style>
+  .activities {
+    padding: 10px var(--padding);
+  }
+
+  .hour {
+    margin: 0px 0px 5px;
+    padding: 10px;
+    background-color: var(--primary-light-color);
+    border-radius: 10px;
+  }
+
+  .hour > p {
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+
+  .hour > ul {
+    padding: 0px 15px;
+  }
+
+  .activities > picture {
+    width: 250px;
+  }
+
+  .activities > picture > img {
+    display: block;
+    width: 100%;
+  }
+
+  @media screen and (min-width: 769px) {
+    .activities {
+      display: flex;
+      gap: 10px;
+    }
+
+    .direction {
+      flex-direction: row-reverse;
+    }
+
+    .activities > .hour {
+      width: 60%;
+    }
+
+    .activities > picture {
+      width: 40%;
+    }
+  }
+</style>

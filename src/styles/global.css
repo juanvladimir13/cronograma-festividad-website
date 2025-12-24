@@ -1,0 +1,92 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: var(--primary-text-color);
+}
+
+body {
+  padding: 20px 0px;
+  background-color: var(--accent-color);
+}
+
+:root {
+  --primary-color: #3F51B5;
+  --primary-light-color: #C5CAE9;
+  --primary-dark-color: #303F9F;
+  --primary-text-color: #212121;
+
+  --secondary-text-color: #757575;
+  --divider-color: #BDBDBD;
+  --text-icon-color: #FFFFFF;
+  --accent-color: #448AFF;
+
+  --text-h1: 3rem;
+  --text-h2: 2.2rem;
+  --text-h3: 1.8rem;
+  --text-h4: 1.7rem;
+  --text-h5: 1.6rem;
+  --text-h6: 1.5rem;
+
+  --text-anchor: 1.5rem;
+  --text-paragraph: 1.8rem;
+
+  --gap-sm: 15px;
+  --gap-md: 20px;
+  --gap-lg: 40px;
+
+  --margin-sm: 15px;
+  --padding: 10px;
+
+  --margin-sm: 15px;
+  --padding-sm: 20px;
+
+  --margin-md: 15px;
+  --padding-md: 40px;
+
+  --margin-lg: 20px;
+  --padding-lg: 80px;
+
+  --margin-xl: 20px;
+  --padding-xl: 100px;
+
+  --width-md: 768px;
+  --width-lg: 992px;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  padding: 0px var(--padding-sm);
+}
+
+@media screen and (min-width: 769px) {
+  .container {
+    padding: 3px var(--padding-md);
+  }
+}
+
+@media screen and (min-width: 993px) {
+  .container {
+    padding: 3px var(--padding-lg);
+  }
+}
+
+@media screen and (min-width: 1201px) {
+  .container {
+    margin: 0px auto;
+    max-width: var(--width-md);
+    padding: 0px var(--padding-xl);
+  }
+}

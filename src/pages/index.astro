@@ -1,0 +1,26 @@
+---
+import "../styles/global.css";
+
+import { ClientRouter } from "astro:transitions";
+import data from "../content/actividades/actividades.yml";
+
+import Day from "../components/Day.astro";
+import Title from "../components/Title.astro";
+import Support from "../components/Support.astro";
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Comunidad Nuevo Horizonte</title>
+    <ClientRouter />
+  </head>
+  <body>
+    
+    <Title title={data.title} aniversario={data.aniversario} />
+    {data.activities.map(({ day, hours }) => <Day day={day} hours={hours} />)}
+    <Support />
+  </body>
+</html>

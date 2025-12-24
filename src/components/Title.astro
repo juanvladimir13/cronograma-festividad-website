@@ -1,0 +1,60 @@
+---
+const { title, aniversario } = Astro.props;
+---
+
+<div class="container header">
+  <h2>{title} <span class="aniversario-title">{aniversario}</span></h2>
+  <img src="bolivia.png" alt="" />
+</div>
+
+<style>
+  .header {
+    /*margin: 10px 0px;*/
+  }
+
+  .header > h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+  }
+
+  .aniversario-title {
+    display: block;
+    font-size: 2rem;
+    color: var(--secondary-text-color);
+  }
+
+  h2 {
+    margin: 10px 0px;
+    text-align: center;
+    font-size: 2.2rem;
+    line-height: 1;
+  }
+
+  img {
+    display: block;
+    margin: 0px auto;
+    width: 30%;
+  }
+
+  @media screen and (min-width: 769px) {
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    img {
+      margin: 0px;
+      width: 20%;
+    }
+
+    .header > h2 {
+    font-size: 3rem;
+  }
+
+  .aniversario-title {
+    font-size: 2.5rem;
+  }
+  }
+</style>
